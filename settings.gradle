@@ -1,0 +1,26 @@
+// settings.gradle
+
+pluginManagement {
+    repositories {
+        // Repositorios para los plugins de Gradle
+        google()
+        mavenCentral()
+        gradlePluginPortal()}
+}
+
+dependencyResolutionManagement {
+    // FAIL_ON_PROJECT_REPOS obliga a que todos los repositorios se declaren aquí
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+
+    repositories {
+        // Repositorios para las dependencias de tu proyecto (librerías)
+        google()
+        mavenCentral()
+        // Si en el futuro necesitas añadir otros, como JitPack, lo harías aquí:
+        // maven { url 'https://www.jitpack.io' }
+    }
+}
+
+
+rootProject.name = "marianavasquezcrudfirebase" // O "android3" si cambiaste el nombre
+include ':app'
